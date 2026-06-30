@@ -30,7 +30,7 @@ Projede siber güvenlik standartlarına uygun olarak veritabanı kimlik bilgiler
    DB_NAME=hastane_randevu_sistemi
    DB_USER=root
    DB_PASS=veritabanı_şifreniz
-```
+   ```
 3. Veritabanı yönetim panelinizden (phpMyAdmin) `hastane_randevu_sistemi` adında bir veritabanı oluşturun ve projenin SQL dosyasını içeri aktarın.
 
 4. Projeyi AppServ (veya benzeri bir yerel sunucu) kullanarak tarayıcınızda çalıştırabilirsiniz.
